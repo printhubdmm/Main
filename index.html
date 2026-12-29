@@ -71,7 +71,6 @@
     }
 
     .address-line { font-size: 13px; color: #d1d5db; }
-
     .contact-chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
 
     .chip {
@@ -131,22 +130,10 @@
       font-size: 10px; font-weight: 700; letter-spacing: 0.6px;
       padding: 5px 10px; border-radius: 999px; text-transform: uppercase;
     }
-    .badge.pink {
-      background: rgba(236, 72, 153, 0.16); color: #f472b6;
-      border: 1px solid rgba(236, 72, 153, 0.35);
-    }
-    .badge.blue {
-      background: rgba(56, 189, 248, 0.16); color: #38bdf8;
-      border: 1px solid rgba(56, 189, 248, 0.35);
-    }
-    .badge.amber {
-      background: rgba(245, 158, 11, 0.16); color: #fbbf24;
-      border: 1px solid rgba(245, 158, 11, 0.35);
-    }
-    .badge.purple {
-      background: rgba(168, 85, 247, 0.16); color: #c084fc;
-      border: 1px solid rgba(168, 85, 247, 0.35);
-    }
+    .badge.pink { background: rgba(236, 72, 153, 0.16); color: #f472b6; border: 1px solid rgba(236, 72, 153, 0.35); }
+    .badge.blue { background: rgba(56, 189, 248, 0.16); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.35); }
+    .badge.amber { background: rgba(245, 158, 11, 0.16); color: #fbbf24; border: 1px solid rgba(245, 158, 11, 0.35); }
+    .badge.purple { background: rgba(168, 85, 247, 0.16); color: #c084fc; border: 1px solid rgba(168, 85, 247, 0.35); }
 
     .arrow-icon {
       width: 28px; height: 28px; border-radius: 50%;
@@ -159,6 +146,8 @@
       height: 150px; display: flex; align-items: center; justify-content: center;
       margin-bottom: 16px;
     }
+
+    .emoji-visual { font-size: 64px; filter: drop-shadow(0 8px 18px rgba(0,0,0,0.4)); }
 
     /* Polaroids Icon */
     .polaroid-stack { position: relative; width: 110px; height: 130px; }
@@ -189,7 +178,7 @@
       overflow: hidden; font-size: 18px;
     }
 
-    /* Mug Icon */
+    /* Mug & Magic Mug Icons */
     .mug-icon-wrap {
       position: relative; width: 104px; height: 104px;
       display: flex; align-items: center; justify-content: center;
@@ -215,8 +204,6 @@
       border: 9px solid #e2e8f0; border-left: none;
       border-radius: 0 22px 22px 0; z-index: 1;
     }
-
-    /* Magic Mug Icon */
     .magic-mug-body {
       width: 78px; height: 96px;
       background: linear-gradient(180deg, #111827 0%, #1f2937 52%, #a855f7 100%);
@@ -250,9 +237,7 @@
       font-size: 10px; font-weight: 800; background: #e11d48; color: #fff;
       padding: 2px 7px; border-radius: 999px; letter-spacing: 0.4px;
     }
-    .delivery-sub {
-      font-size: 11px; color: #cbd5e1; margin: -10px 0 14px; font-weight: 600;
-    }
+    .delivery-sub { font-size: 11px; color: #cbd5e1; margin: -10px 0 14px; font-weight: 600; }
 
     .card-footer {
       display: flex; align-items: center; justify-content: space-between;
@@ -264,13 +249,11 @@
     .card-footer.amber { color: #fbbf24; }
     .card-footer.purple { color: #c084fc; }
 
-    /* Coming Soon Strip */
     .coming-strip {
       margin-top: 18px;
       background: rgba(21, 24, 34, 0.55);
       border: 1px dashed var(--card-border);
-      border-radius: 14px;
-      padding: 14px 20px;
+      border-radius: 14px; padding: 14px 20px;
       display: flex; align-items: center; justify-content: center;
       gap: 10px; text-align: center; flex-wrap: wrap;
       font-size: 13px; color: var(--text-muted);
@@ -316,154 +299,8 @@
     <div class="head-note">More products coming soon</div>
   </div>
 
-  <div class="grid">
-    <!-- Polaroids Card -->
-    <a class="card" href="https://printhubmakeyourowndesign.github.io/Polaroids-2026/">
-      <div>
-        <div class="card-top">
-          <span class="badge pink">● Order Now</span>
-          <span class="arrow-icon">↗</span>
-        </div>
-
-        <div class="visual">
-          <div class="polaroid-stack">
-            <div class="p-card left"></div>
-            <div class="p-card right"></div>
-            <div class="p-card center">
-              <div class="p-inner">
-                <span style="font-size:20px;">📷</span>
-                <span>MEMORIES</span>
-              </div>
-              <div class="p-caption">Print Hub ★</div>
-            </div>
-          </div>
-        </div>
-
-        <h3 class="card-title">Polaroids</h3>
-        <div class="card-desc">36 Polaroids • 6.4 × 9.3 cm Prints</div>
-
-        <div class="price-row">
-          <span class="old-price">₹199</span>
-          <span class="new-price">₹99</span>
-          <span class="off-badge">50% OFF</span>
-        </div>
-        <div class="delivery-sub">Delivery charges applicable</div>
-      </div>
-
-      <div class="card-footer pink">
-        <span>Launch Polaroids Studio</span>
-        <span>→</span>
-      </div>
-    </a>
-
-    <!-- Passport Photos Card -->
-    <a class="card" href="https://printhubmakeyourowndesign.github.io/passport/">
-      <div>
-        <div class="card-top">
-          <span class="badge blue">● Instant Ready</span>
-          <span class="arrow-icon">↗</span>
-        </div>
-
-        <div class="visual">
-          <div class="passport-grid-icon">
-            <div class="pp-cell">👤</div>
-            <div class="pp-cell">👤</div>
-            <div class="pp-cell">👤</div>
-            <div class="pp-cell">👤</div>
-            <div class="pp-cell">👤</div>
-            <div class="pp-cell">👤</div>
-          </div>
-        </div>
-
-        <h3 class="card-title">Passport Photos</h3>
-        <div class="card-desc">30 Copies • Instant Print Ready</div>
-
-        <div class="price-row">
-          <span class="old-price">₹199</span>
-          <span class="new-price">₹99</span>
-          <span class="off-badge">50% OFF</span>
-        </div>
-        <div class="delivery-sub">Delivery charges applicable</div>
-      </div>
-
-      <div class="card-footer blue">
-        <span>Launch Passport Tool</span>
-        <span>→</span>
-      </div>
-    </a>
-
-    <!-- Custom Mug Print Card -->
-    <a class="card" href="https://printhubmakeyourowndesign.github.io/mug/">
-      <div>
-        <div class="card-top">
-          <span class="badge amber">● New Launch</span>
-          <span class="arrow-icon">↗</span>
-        </div>
-
-        <div class="visual">
-          <div class="mug-icon-wrap">
-            <div class="mug-body">
-              <div class="mug-print">
-                <span style="font-size:18px;">☕</span>
-                <span>YOUR PHOTO</span>
-              </div>
-            </div>
-            <div class="mug-handle"></div>
-          </div>
-        </div>
-
-        <h3 class="card-title">Custom Mug Print</h3>
-        <div class="card-desc">Live 3D Preview • BG Remover • Fonts</div>
-
-        <div class="price-row">
-          <span class="old-price">₹400</span>
-          <span class="new-price">₹200</span>
-          <span class="off-badge">50% OFF</span>
-        </div>
-        <div class="delivery-sub">+ ₹100 Delivery (Total ₹300)</div>
-      </div>
-
-      <div class="card-footer amber">
-        <span>Launch Mug Studio</span>
-        <span>→</span>
-      </div>
-    </a>
-
-    <!-- Magic Mug Card -->
-    <a class="card" href="https://printhubmakeyourowndesign.github.io/magic-mug/">
-      <div>
-        <div class="card-top">
-          <span class="badge purple">● Heat Reveal</span>
-          <span class="arrow-icon">↗</span>
-        </div>
-
-        <div class="visual">
-          <div class="mug-icon-wrap">
-            <div class="magic-mug-body">
-              <span style="font-size:22px;margin-bottom:4px;">✨</span>
-              <span>MAGIC<br/>REVEAL</span>
-            </div>
-            <div class="magic-mug-handle"></div>
-          </div>
-        </div>
-
-        <h3 class="card-title">Magic Mug</h3>
-        <div class="card-desc">Pour Hot Water • Matte Print Reveals</div>
-
-        <div class="price-row">
-          <span class="old-price">₹600</span>
-          <span class="new-price">₹300</span>
-          <span class="off-badge">50% OFF</span>
-        </div>
-        <div class="delivery-sub">+ ₹100 Delivery (Total ₹400)</div>
-      </div>
-
-      <div class="card-footer purple">
-        <span>Launch Magic Mug Studio</span>
-        <span>→</span>
-      </div>
-    </a>
-  </div>
+  <!-- Cards are loaded automatically from products.js -->
+  <div class="grid" id="productGrid"></div>
 
   <div class="coming-strip">
     <strong>Coming Soon:</strong>
@@ -474,6 +311,69 @@
 <a class="wa-float" href="https://wa.me/919014700637" target="_blank" rel="noopener" title="Chat on WhatsApp">
   💬
 </a>
+
+<!-- Load your product catalog & render cards automatically -->
+<script src="products.js"></script>
+<script>
+  const visualTemplates = {
+    polaroids: `
+      <div class="polaroid-stack">
+        <div class="p-card left"></div>
+        <div class="p-card right"></div>
+        <div class="p-card center">
+          <div class="p-inner"><span style="font-size:20px;">📷</span><span>MEMORIES</span></div>
+          <div class="p-caption">Print Hub ★</div>
+        </div>
+      </div>`,
+    passport: `
+      <div class="passport-grid-icon">
+        <div class="pp-cell">👤</div><div class="pp-cell">👤</div><div class="pp-cell">👤</div>
+        <div class="pp-cell">👤</div><div class="pp-cell">👤</div><div class="pp-cell">👤</div>
+      </div>`,
+    mug: `
+      <div class="mug-icon-wrap">
+        <div class="mug-body">
+          <div class="mug-print"><span style="font-size:18px;">☕</span><span>YOUR PHOTO</span></div>
+        </div>
+        <div class="mug-handle"></div>
+      </div>`,
+    'magic-mug': `
+      <div class="mug-icon-wrap">
+        <div class="magic-mug-body">
+          <span style="font-size:22px;margin-bottom:4px;">✨</span><span>MAGIC<br/>REVEAL</span>
+        </div>
+        <div class="magic-mug-handle"></div>
+      </div>`
+  };
+
+  const grid = document.getElementById('productGrid');
+  grid.innerHTML = PRODUCTS.map(p => {
+    const visualHTML = visualTemplates[p.visual] || `<div class="emoji-visual">${p.visual}</div>`;
+    return `
+      <a class="card" href="${p.url}">
+        <div>
+          <div class="card-top">
+            <span class="badge ${p.color}">● ${p.badge}</span>
+            <span class="arrow-icon">↗</span>
+          </div>
+          <div class="visual">${visualHTML}</div>
+          <h3 class="card-title">${p.name}</h3>
+          <div class="card-desc">${p.desc}</div>
+          <div class="price-row">
+            <span class="old-price">₹${p.oldPrice}</span>
+            <span class="new-price">₹${p.newPrice}</span>
+            <span class="off-badge">${p.offBadge}</span>
+          </div>
+          <div class="delivery-sub">${p.delivery}</div>
+        </div>
+        <div class="card-footer ${p.color}">
+          <span>${p.cta}</span>
+          <span>→</span>
+        </div>
+      </a>
+    `;
+  }).join('');
+</script>
 
 </body>
 </html>
