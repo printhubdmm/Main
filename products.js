@@ -53,5 +53,18 @@ const PRODUCTS = [
     visual: "magic-mug",
     url: "https://printhubmakeyourowndesign.github.io/magic-mug/",
     cta: "Launch Magic Mug Studio"
+  },
+    {
+    name: "PVC Card Print",
+    desc: "One Side ₹99 • Two Sides ₹129 • CR80 ID Size",
+    oldPrice: 129,
+    newPrice: 99,
+    offBadge: "STARTS @",
+    delivery: "One Side ₹99 | Two Sides ₹129",
+    badge: "New Launch",
+    color: "blue",
+    visual: "🪪",
+    url: "https://printhubmakeyourowndesign.github.io/pvc-card/",
+    cta: "Launch PVC Card Studio"
   }
 ];
